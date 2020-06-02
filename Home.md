@@ -1,4 +1,4 @@
-**Viper(蝰蛇)是一款基于B/S架构的metasploit-framework图形化工具,主要面向于合法授权的渗透测试人员及红队人员.** 
+**Viper是一款基于B/S架构的metasploit-framework图形化工具,主要面向于合法授权的渗透测试人员及红队人员.** 
 
 - 如果从未接触过metasploit-framework,Viper可以帮助你已直观/可视化的方式入门metasploit-framework.
 - 如果已经熟练使用metasploit-framework,Viper图形化功能可以简化操作步骤,无需手工输入繁杂的参数.
