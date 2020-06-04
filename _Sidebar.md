@@ -14,7 +14,8 @@
 * [基础](https://github.com/FunnyWolf/Viper/wiki/%E5%9F%BA%E7%A1%80)
 * [进阶](https://github.com/FunnyWolf/Viper/wiki/%E8%BF%9B%E9%98%B6)
 
-## 功能
+## 基础操作
+* [登录平台](https://github.com/FunnyWolf/Viper/wiki/登录平台)
 
 
 
