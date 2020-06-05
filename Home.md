@@ -71,6 +71,3 @@
 * [Telegram Bot](https://github.com/FunnyWolf/Viper/wiki/Telegram-Bot)
 * [Session监控](https://github.com/FunnyWolf/Viper/wiki/Session%E7%9B%91%E6%8E%A7)
 * [关于VIPER](https://github.com/FunnyWolf/Viper/wiki/%E5%85%B3%E4%BA%8EVIPER)
-
-## 免责声明
-**Viper提供程序(方法)可能带有攻击性,仅供安全研究与教学之用,用户将其做其他用途,由用户承担全部法律及连带责任,Viper不承担任何法律及连带责任.** 
