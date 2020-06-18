@@ -38,7 +38,7 @@
 * [运行模块](https://github.com/FunnyWolf/Viper/wiki/运行模块)
 
 ## 实时输出
-* [实时输出](https://github.com/FunnyWolf/Viper/wiki/运行模块)
+* [实时输出](https://github.com/FunnyWolf/Viper/wiki/实时输出)
 
 ## 任务列表
 * [任务列表](https://github.com/FunnyWolf/Viper/wiki/任务列表)
